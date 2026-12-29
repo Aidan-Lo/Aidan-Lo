@@ -17,6 +17,7 @@ A first-year Computer Engineering student at the University of Toronto (B.A.Sc. 
 - **Explosive synchronization (S.T. Yau High School Science Award, 2025):** Python model of Kuramoto oscillators on Watts-Strogatz small-world networks.
 - **Rayleigh-Bénard convection (HKYPT 2025, Silver Award, top 10 of 70 teams):** predictive model from the Navier-Stokes equations, checked with a Python numerical solver.
 - **RC car:** Arduino car in C++ with a joystick remote over nRF24L01 radios, an L298N motor driver and a failsafe stop. [Code](https://github.com/Aidan-Lo/rc-car)
+- **Wordle solver:** Python bot that picks each guess by Shannon entropy, vectorized with NumPy. [Code](https://github.com/Aidan-Lo/wordle-solver)
 
 ### 🌱 Outside of code
 
