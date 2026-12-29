@@ -10,6 +10,7 @@ I'm a first-year Computer Engineering student at the University of Toronto (B.A.
 - **Wireless power transfer research, CityU Hong Kong (2025):** analyzed and simulated coil structures and compensation topologies for autonomous drone charging.
 - **Explosive synchronization (S.T. Yau High School Science Award, 2025):** Python model of Kuramoto oscillators on Watts-Strogatz small-world networks.
 - **Rayleigh-Bénard convection (HKYPT 2025, Silver Award, top 10 of 70 teams):** predictive model from the Navier-Stokes equations, checked with a Python numerical solver.
+- **RC car:** Arduino car in C++ with a joystick remote over nRF24L01 radios, an L298N motor driver and a failsafe stop. [Code](https://github.com/Aidan-Lo/rc-car)
 
 ### Outside of code
 
@@ -17,7 +18,7 @@ I founded Sophos Youth Academy, a hybrid tutoring program for underprivileged yo
 
 ### Tools
 
-Python, Fusion 360
+Python, C++, Arduino, Fusion 360
 
 ### Find me
 
