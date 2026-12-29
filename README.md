@@ -1,14 +1,12 @@
-# 👋 Hi, I'm Aidan
+# 👋 Hi, I'm Aidan - a 1st year Computer Engineering student [@UofT](https://www.utoronto.ca)!
 
-A first-year Computer Engineering student at the University of Toronto (B.A.Sc. with PEY Co-op, Class of 2030).
+- 👀 I'm currently seeking summer 2027 internships, May to late September (Prev: AI Automation Intern at AXA)
+- 🌱 I'm interested in AI automation, physics simulations and hardware and want to learn more about them
+- 🚣 I enjoy dragon boating
 
-- 🔭 Looking for summer 2027 internships (May to late September)
-- 💼 Previously an AI Automation Intern at AXA
-- 🤖 Interested in AI automation, physics simulations and hardware
+### 📫 Connect with me:
 
-### 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aidanlo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aidanlo/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aidanlo/)
 
 ### 🛠️ What I've worked on
 
@@ -19,14 +17,20 @@ A first-year Computer Engineering student at the University of Toronto (B.A.Sc. 
 - **RC car:** Arduino car in C++ with a joystick remote over nRF24L01 radios, an L298N motor driver and a failsafe stop. [Code](https://github.com/Aidan-Lo/rc-car)
 - **Wordle solver:** Python bot that picks each guess by Shannon entropy, vectorized with NumPy. [Code](https://github.com/Aidan-Lo/wordle-solver)
 
-### 🌱 Outside of code
+### 🤝 Outside of code
 
 I founded Sophos Youth Academy, a hybrid tutoring program for underprivileged youth with 25+ volunteer tutors and 45 students.
 
-### 💻 Languages and Tools
+### 🧑‍💻 Languages and Tools I've used:
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white) ![Fusion 360](https://img.shields.io/badge/Fusion%20360-FF6F00?style=for-the-badge&logo=autodesk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Fusion 360](https://img.shields.io/badge/Fusion%20360-FF6F00?style=for-the-badge&logo=autodesk&logoColor=white)
 
-### 📊 GitHub Stats
+---
+
+### 📊 GitHub Stats:
+
+![Profile views](https://komarev.com/ghpvc/?username=Aidan-Lo&color=0e75b6&style=flat)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=Aidan-Lo&theme=tokyonight&hide_border=true)
 
 ![GitHub stats](profile/stats.svg) ![Top languages](profile/top-langs.svg)
